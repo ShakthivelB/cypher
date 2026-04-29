@@ -203,7 +203,7 @@ Possible enhancements:
 ## Author
 
 Shakthi
-Cybersecurity / SOC Enthusiast
+Cybersecurity Enthusiast
 GitHub: https://github.com/ShakthivelB
 
 ---
